@@ -16,7 +16,7 @@
 
 ## Overview
 
-This project provides a comprehensive exploration of the machine learning pipeline, from data preprocessing through model deployment. Developed as part of the SIG788 Engineering AI Solutions course at Deakin University, it serves as both an educational resource and a practical reference for ML practitioners.
+This project provides a comprehensive exploration of the machine learning pipeline, from data preprocessing through model deployment. Developed as part of the Engineering AI Solutions course at Deakin University, it serves as both an educational resource and a practical reference for ML practitioners.
 
 ## Key Topics Covered
 
