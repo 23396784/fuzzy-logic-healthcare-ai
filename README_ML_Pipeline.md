@@ -96,7 +96,7 @@ print(f"Mean performance: {scores.mean():.3f} ± {scores.std():.3f}")
 
 **Author**: Victor Prefa  
 **Program**: Master of Data Science & Business Analytics, Deakin University (Distinction)  
-**Course**: SIG788 – Engineering AI Solutions
+**Course**:  Engineering AI Solutions
 
 ## License
 
