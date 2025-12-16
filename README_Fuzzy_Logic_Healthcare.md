@@ -149,7 +149,7 @@ THEN (intervention_urgency IS high)
 
 **Author**: Victor Prefa, MD  
 **Program**: Master of Data Science & Business Analytics, Deakin University (Distinction)  
-**Course**: SIG788 – Engineering AI Solutions  
+**Course: Engineering AI Solutions  
 **Level**: Credit-level submission
 
 ## Clinical Background
